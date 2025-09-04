@@ -1,0 +1,38 @@
+<nz-layout>
+  <nz-header>
+    <div class="header-content">
+      <img src="/assets/logo.png" alt="" />
+      <button nz-button class="get-started-button">Get Started</button>
+    </div>
+  </nz-header>
+
+  <nz-content>
+    <div class="content">
+      <div class="latest-blogs">Latest Blogs</div>
+      <div class="blog-post">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+      
+      <form nz-form [formGroup]="form">
+        <div class="email-input">
+          <nz-form-item>
+            <nz-form-control nzErrorTip="The input is not valid E-mail!">
+              <input nz-input formControlName="email" id="email" placeholder="Enter your email" />
+            </nz-form-control>
+          </nz-form-item>
+          <button nz-button nzType="primary" (click)="subscribe()">Subscribe</button>
+        </div>
+      </form>
+
+      <div class="category-list">
+        <button nz-button routerLink="home/technology">Technology</button>
+        <button nz-button>Startup</button>
+        <button nz-button routerLink="/home">Hobbies</button>
+        <button nz-button>LifeStyle</button>
+      </div>
+    </div>
+    <div class="box">
+      <div class="fun"><router-outlet></router-outlet></div>
+    </div>
+  </nz-content>
+
+  <nz-footer>All Rights Reserved</nz-footer>
+</nz-layout>
